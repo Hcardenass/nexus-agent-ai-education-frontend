@@ -1,36 +1,139 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 EDU-NEXUS Frontend
 
-## Getting Started
+> Interfaz web moderna para el asistente educativo con IA. Genera rúbricas, exámenes, planes de clase y presentaciones basándose en tus sílabos académicos.
 
-First, run the development server:
+[![Next.js](https://img.shields.io/badge/Next.js-16-black.svg)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-61DAFB.svg)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6.svg)](https://www.typescriptlang.org/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38B2AC.svg)](https://tailwindcss.com/)
+
+---
+
+## 🚀 Características
+
+- 💬 **Chat inteligente** con IA pedagógica
+- 📝 **Generación automática** de rúbricas y exámenes
+- 🎨 **Presentaciones** con imágenes generadas por IA
+- 📚 **Gestión de sílabos** múltiples
+- 🎯 **Interfaz moderna** con TailwindCSS
+- ⚡ **Respuestas en tiempo real** con streaming
+
+---
+
+## 🛠️ Stack Tecnológico
+
+- **Framework:** Next.js 16 (App Router)
+- **UI:** React 19 + TypeScript 5
+- **Styling:** TailwindCSS 4
+- **Icons:** Lucide React
+- **Backend:** FastAPI (Python)
+- **Deployment:** Vercel
+
+---
+
+## 📦 Instalación
+
+### **1. Clonar repositorio**
+
+```bash
+git clone https://github.com/Hcardenass/nexus-agent-ai-education-frontend.git
+cd nexus-agent-ai-education-frontend
+```
+
+### **2. Instalar dependencias**
+
+```bash
+npm install
+# o
+yarn install
+# o
+pnpm install
+```
+
+### **3. Configurar variables de entorno**
+
+```bash
+cp .env.example .env.local
+```
+
+Edita `.env.local` y configura:
+
+```bash
+NEXT_PUBLIC_API_URL=http://localhost:8000  # URL del backend
+```
+
+### **4. Iniciar servidor de desarrollo**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔗 Backend
 
-## Learn More
+Este frontend requiere el backend de EDU-NEXUS:
 
-To learn more about Next.js, take a look at the following resources:
+- 🖥️ **Repositorio Backend:** [nexus-agent-ai-education](https://github.com/Hcardenass/nexus-agent-ai-education)
+- 📚 **Documentación API:** `http://localhost:8000/docs`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Estructura del Proyecto
 
-## Deploy on Vercel
+```
+nexus-agent-ai-education-frontend/
+├── src/
+│   ├── app/                 # App Router (Next.js 16)
+│   │   ├── page.tsx        # Página principal
+│   │   └── layout.tsx      # Layout global
+│   ├── components/          # Componentes React
+│   │   ├── ChatInterface.tsx
+│   │   ├── MessageList.tsx
+│   │   └── SyllabiSelector.tsx
+│   └── lib/                 # Utilidades
+│       └── utils.ts
+├── public/                  # Archivos estáticos
+├── .env.example            # Variables de entorno
+├── package.json            # Dependencias
+└── README.md               # Este archivo
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚢 Despliegue
+
+### **Vercel (Recomendado)**
+
+1. Push a GitHub
+2. Importar en [Vercel](https://vercel.com)
+3. Configurar `NEXT_PUBLIC_API_URL`
+4. Deploy automático
+
+### **Otras opciones**
+
+- **Netlify:** Compatible con Next.js
+- **Railway:** Soporte para Next.js
+- **Docker:** `docker build -t edu-nexus-frontend .`
+
+---
+
+## 🔗 Enlaces
+
+- 🖥️ [Backend Repository](https://github.com/Hcardenass/nexus-agent-ai-education)
+- 📚 [Next.js Documentation](https://nextjs.org/docs)
+- 🎨 [TailwindCSS Documentation](https://tailwindcss.com/docs)
+
+---
+
+## 👨‍💻 Autor
+
+**Hector Adrian Cardenas Camacho**
+- 🐙 GitHub: [@Hcardenass](https://github.com/Hcardenass)
+- 💼 LinkedIn: [Hector Adrian Cardenas Camacho](https://www.linkedin.com/in/hector-cardenas-camacho-197101169/)
+
+---
+
+⭐ Si este proyecto te fue útil, considera darle una estrella en GitHub!
